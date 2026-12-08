@@ -1,0 +1,22 @@
+# 合同管家 contract-ledger 运行依赖
+#
+# 安装：
+#     pip install -r requirements.txt
+#
+# 环境：Python 3.11+（当前开发环境为 3.14）
+# 说明：sqlite3 / json / hashlib / pathlib 等均为标准库，不在此列出；
+#       .env 由 leader/config.py 自行解析，不依赖 python-dotenv。
+
+# ---- LLM 接入与流程编排 ----
+langchain>=1.0,<2.0
+langchain-core>=1.0,<2.0
+langchain-openai>=1.0,<2.0    # init_chat_model("openai:...") 需要对应 provider 包
+langgraph>=1.0,<2.0           # pipeline.py 的 StateGraph 状态机
+
+# ---- 数据模型 ----
+pydantic>=2.7,<3.0            # models.py、review.py 的字段校验
+
+# ---- 文档解析与导出 ----
+python-docx>=1.1,<2.0         # parse.py 读取 .docx 合同
+pypdf>=4.0,<8.0               # parse.py 读取 .pdf 合同
+openpyxl>=3.1,<4.0            # export.py 导出 .xlsx 台账
