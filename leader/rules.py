@@ -14,7 +14,7 @@ import re
 from datetime import date
 
 from .config import EXPIRY_WARN_DAYS
-from .models import Contract, Extracted, Issue, Level
+from leader.models.models import Contract, Extracted, Issue, Level
 
 _DIGITS = {
     "零": 0, "〇": 0, "壹": 1, "贰": 2, "叁": 3, "肆": 4, "伍": 5,
