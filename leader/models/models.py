@@ -139,7 +139,7 @@ class Contract:
             "生效日期": self.effective_date.isoformat() if self.effective_date else "",
             "到期日期": self.expire_date.isoformat() if self.expire_date else "",
             "剩余天数": self.days_to_expiry(),
-            "自动续约": "是" if self.auto_renew else "否",
+            "自动续约": {True: "是", False: "否", None: "未识别"}[self.auto_renew],
             "付款方式": self.payment_terms or "",
             "问题数": len(self.issues),
             "高风险数": sum(1 for i in self.issues if i.level is Level.HIGH),
