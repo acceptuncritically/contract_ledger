@@ -12,7 +12,7 @@ from datetime import date
 from pathlib import Path
 
 from .config import DB_PATH
-from .models import Contract, Issue, Level
+from leader.models.models import Contract, Issue, Level
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS contracts (
