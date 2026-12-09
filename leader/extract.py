@@ -12,7 +12,7 @@ from __future__ import annotations
 from langchain_core.prompts import ChatPromptTemplate
 
 from .llm import get_llm
-from .models import Extracted
+from leader.models.models import Extracted
 from .parse import ParsedDoc
 
 MAX_CHARS = 16_000
