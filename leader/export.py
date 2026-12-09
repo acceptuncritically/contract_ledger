@@ -9,7 +9,7 @@ from __future__ import annotations
 from datetime import date
 from pathlib import Path
 
-from .models import Contract, Level
+from leader.models.models import Contract, Level
 
 HEADERS = [
     "合同名称", "合同编号", "甲方", "乙方", "金额(元)", "签订日期",
