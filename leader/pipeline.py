@@ -21,7 +21,7 @@ from langgraph.graph import END, START, StateGraph
 
 from . import rules
 from .extract import extract_contract
-from .models import Contract, Extracted, Issue, Level
+from leader.models.models import Contract, Extracted, Issue, Level
 from .parse import ParsedDoc, parse
 from .review import review_risks
 
