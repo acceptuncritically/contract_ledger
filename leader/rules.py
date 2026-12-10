@@ -13,7 +13,7 @@ from __future__ import annotations
 import re
 from datetime import date
 
-from .config import EXPIRY_WARN_DAYS
+from leader.config.config import EXPIRY_WARN_DAYS
 from leader.models.models import Contract, Extracted, Issue, Level
 
 _DIGITS = {
