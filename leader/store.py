@@ -11,7 +11,7 @@ import sqlite3
 from datetime import date
 from pathlib import Path
 
-from .config import DB_PATH
+from leader.config.config import DB_PATH
 from leader.models.models import Contract, Issue, Level
 
 SCHEMA = """
