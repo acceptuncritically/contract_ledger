@@ -1,4 +1,4 @@
-"""模型接入。只支持 OpenAI 兼容协议，覆盖 OpenAI / DeepSeek / 通义 / 本地 vLLM。"""
+"""模型接入。DeepSeek / 通义 / 本地 vLLM。"""
 
 from __future__ import annotations
 
@@ -15,9 +15,6 @@ class ConfigError(RuntimeError):
 
 
 def get_llm(temperature: float = 0.0) -> BaseChatModel:
-    model =DEFAULT_MODEL
-
-
     kwargs = {
         "api_key": os.getenv("DEEPSEEK_API_KEY", ""),
         "base_url": os.getenv("DEEPSEEK_BASE_URL", ""),
